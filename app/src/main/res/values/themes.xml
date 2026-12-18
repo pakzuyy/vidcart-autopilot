@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.VidCartAutopilot" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#EE4D2D</item>
+        <item name="colorPrimaryVariant">#D83D1F</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#FF6533</item>
+        <item name="android:statusBarColor">#EE4D2D</item>
+    </style>
+</resources>

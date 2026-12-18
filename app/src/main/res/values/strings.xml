@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VidCart Autopilot</string>
+    <string name="accessibility_service_label">VidCart Autopilot (Pengendali Layar)</string>
+    <string name="accessibility_service_desc">Membantu mengetuk tombol dan mengisi caption di Shopee Video berdasarkan antrean yang kamu siapkan. Akan berhenti otomatis jika muncul CAPTCHA/verifikasi.</string>
+</resources>
